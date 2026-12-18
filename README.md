@@ -1,8 +1,8 @@
 # One Python program writes a 113-character worst-advice confession, chosen from 24 candidates scored against a 0.70 bar, for a 140-character one-line gate
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-u--gea--x--act--one--line--the--worst--advice--you--ever--e7336460-blue)](https://make.fun)
-[![repository](https://img.shields.io/badge/repo-makefun--worst--advice-green)](#how-it-works)
-[![entry length](https://img.shields.io/badge/entry-113%20of%20140%20characters-orange)](#the-line)
+[![make.fun · u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460?utm_source=github&utm_medium=readme&utm_campaign=u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
+[![rank](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/rengorengoku-a11y/makefun-worst-advice/rank.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
+[![reward](https://make.fun/badge/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460/rengorengoku-a11y/makefun-worst-advice/reward.svg)](https://make.fun/bounty/u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460?utm_source=github&utm_medium=readme&utm_campaign=u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460)
 
 Entry for the make.fun competition
 `u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460`
